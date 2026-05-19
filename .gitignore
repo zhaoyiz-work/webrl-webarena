@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Runtime artifacts
+results/
+.auth/
+log_files/
+*.log
+
+# Large model binaries
+*.bin
+*.safetensors
+models/
+
+# Allow training data .pt files but ignore model checkpoints
+# scripts/webarena_lite_sft.pt is tracked intentionally
+
+# Generated configs (regenerate via generate_test_data.py)
+evaluation/config_files/wa/test_webarena_lite/
+evaluation/config_files/wa/test_webarena.json
+
+# Temp files
+llms/providers/temp/
+.DS_Store
