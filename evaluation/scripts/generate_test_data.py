@@ -17,7 +17,7 @@ def main() -> None:
         print(f"WIKIPEDIA: {WIKIPEDIA}")
         print(f"MAP: {MAP}")
         
-        inp_paths = ["config_files/wa/test_webarena.raw.json", "config_files/wa/test_webarena_lite.raw.json"]
+        inp_paths = [p for p in ["config_files/wa/test_webarena.raw.json", "config_files/wa/test_webarena_lite.raw.json"] if os.path.exists(p)]
         replace_map = {
             "__REDDIT__": REDDIT,
             "__SHOPPING__": SHOPPING,
